@@ -1,0 +1,83 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="c-hood" x1="180" y1="380" x2="540" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3044ff"/>
+      <stop offset="55%" stop-color="#1f30ff"/>
+      <stop offset="100%" stop-color="#0e1770"/>
+    </linearGradient>
+    <linearGradient id="c-skin" x1="360" y1="140" x2="360" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd5b8"/>
+      <stop offset="100%" stop-color="#f2a982"/>
+    </linearGradient>
+    <linearGradient id="c-hair" x1="250" y1="80" x2="470" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#282f66"/>
+      <stop offset="100%" stop-color="#0d1136"/>
+    </linearGradient>
+    <linearGradient id="c-laptop" x1="220" y1="526" x2="500" y2="704" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f2ee"/>
+      <stop offset="100%" stop-color="#9ca6e8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Vibrant floating code/orbit glyphs -->
+  <g stroke="#8f9bff" stroke-width="3.5" stroke-linecap="round">
+    <path d="M135 235L110 255L135 275"/>
+    <path d="M168 230L152 280" stroke="#ff5e78"/>
+    <path d="M185 235L210 255L185 275"/>
+    <circle cx="578" cy="215" r="16" stroke="#38bdf8" stroke-dasharray="5 5"/>
+    <path d="M555 340H605" stroke="#ff5e78"/>
+    <path d="M570 356H615"/>
+  </g>
+
+  <!-- Back hair / silhouette -->
+  <path d="M236 225C228 152 276 82 360 82C444 82 492 152 484 225C496 245 496 286 472 302L248 302C224 286 224 245 236 225Z" fill="#101542"/>
+
+  <!-- Cobalt Hoodie / Shoulders -->
+  <path d="M150 720C156 565 210 442 294 404L360 426L426 404C510 442 564 565 570 720H150Z" fill="url(#c-hood)"/>
+  <!-- Hoodie collar & drawstrings -->
+  <path d="M276 410C298 468 330 492 360 492C390 492 422 468 444 410C418 390 302 390 276 410Z" fill="#141e8c"/>
+  <path d="M312 486L305 560M408 486L415 560" stroke="#f4f2ee" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Neck & Warm Shadow -->
+  <path d="M324 358H396V425C396 446 378 460 360 460C342 460 324 446 324 425V358Z" fill="#f0a882"/>
+  <path d="M324 358H396V394C374 404 346 404 324 394V358Z" fill="#d98762"/>
+
+  <!-- Ears -->
+  <ellipse cx="256" cy="264" rx="18" ry="26" fill="#f5b490"/>
+  <ellipse cx="464" cy="264" rx="18" ry="26" fill="#f5b490"/>
+
+  <!-- Face -->
+  <path d="M262 214C262 156 304 126 360 126C416 126 458 156 458 214V276C458 338 410 384 360 384C310 384 262 338 262 276V214Z" fill="url(#c-skin)"/>
+
+  <!-- Sharp Hair Swoop with Cobalt Rim -->
+  <path d="M250 220C244 148 294 94 366 92C434 90 476 138 470 218C456 184 432 164 398 160C362 182 322 188 282 172C268 186 258 202 250 220Z" fill="url(#c-hair)"/>
+  <path d="M312 106C348 92 406 96 436 126C404 122 368 134 334 152C312 140 302 124 312 106Z" fill="#4f63ff"/>
+
+  <!-- Electric Studio Headphones -->
+  <path d="M242 246C242 156 296 98 360 98C424 98 478 156 478 246" stroke="#18226e" stroke-width="16" stroke-linecap="round" fill="none"/>
+  <rect x="224" y="228" width="32" height="72" rx="14" fill="#ff425e" stroke="#0d1345" stroke-width="4"/>
+  <rect x="464" y="228" width="32" height="72" rx="14" fill="#ff425e" stroke="#0d1345" stroke-width="4"/>
+
+  <!-- Glasses with Blue Screen Reflection -->
+  <g stroke="#0e1445" stroke-width="4">
+    <rect x="288" y="236" width="58" height="38" rx="10" fill="#8f9bff" fill-opacity="0.28"/>
+    <rect x="374" y="236" width="58" height="38" rx="10" fill="#8f9bff" fill-opacity="0.28"/>
+    <path d="M346 252H374"/>
+  </g>
+  <circle cx="318" cy="255" r="7" fill="#0d123b"/>
+  <circle cx="402" cy="255" r="7" fill="#0d123b"/>
+  <circle cx="320" cy="253" r="2.5" fill="#ffffff"/>
+  <circle cx="404" cy="253" r="2.5" fill="#ffffff"/>
+
+  <!-- Eyebrows & Confident Smile -->
+  <path d="M294 224C308 219 326 220 338 225" stroke="#101542" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M382 225C394 220 412 219 426 224" stroke="#101542" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M338 326C352 334 372 332 384 322" stroke="#b85b48" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Glowing Laptop at bottom -->
+  <path d="M214 550C214 536 225 526 238 526H482C495 526 506 536 506 550L490 704H230L214 550Z" fill="url(#c-laptop)"/>
+  <path d="M236 544H484L472 688H248L236 544Z" fill="#0d1342"/>
+  <!-- Glowing AK mark on laptop -->
+  <path d="M334 628L344 600H352L362 628H355L353 622H343L341 628H334ZM344.5 617H351.5L348 607L344.5 617Z" fill="#f4f2ee"/>
+  <path d="M366 600H373V612L383 600H391L380 613L391 628H383L373 615V628H366V600Z" fill="#38bdf8"/>
+</svg>
